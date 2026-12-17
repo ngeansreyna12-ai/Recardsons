@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#111c17" />
+    <meta
+      name="description"
+      content="Richardsons serviced living in BKK1 Phnom Penh. Discover one, two and three bedroom residences and penthouse options."
+    />
+    <title>Richardsons | Serviced Living in BKK1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"
+          >Richardsons<small>SERVICED LIVING · BKK1</small></a
+        >
+        <nav class="nav">
+          <a href="#about">The residence</a><a href="#residences">Apartments</a
+          ><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a
+          ><a class="btn" href="#contact">Arrange a viewing ↗</a>
+        </nav>
+        <button
+          class="menu"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav">
+        <a href="#about">The residence</a><a href="#residences">Apartments</a
+        ><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a
+        ><a class="btn" href="#contact">Arrange a viewing ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <img id="heroImg" alt="Richardsons rooftop swimming pool" />
+        <div class="wrap">
+          <div class="eyebrow">An elevated way to live · Phnom Penh</div>
+          <h1>Make room for<br /><em>exceptional living.</em></h1>
+          <p>
+            Discover considered, fully serviced residences in the heart of BKK1.
+            Your private retreat, with the city at your doorstep.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#residences">Explore residences ↗</a
+            ><a class="btn outline" href="#contact">Book a private viewing</a>
+          </div>
+        </div>
+      </section>
+      <section class="section light" id="about">
+        <div class="wrap split">
+          <div class="reveal">
+            <div class="eyebrow">Welcome to Richardsons</div>
+            <h2>More than a place to stay.</h2>
+            <p>
+              Discover comfortable serviced living in one of Phnom Penh's most
+              connected neighbourhoods, with furnished homes and facilities
+              designed for everyday convenience.
+            </p>
+            <div class="intro-stats">
+              <div>
+                <strong>1–3 &amp; Penthouse</strong><span>Bedroom options</span>
+              </div>
+              <div><strong>BKK1</strong><span>Prime address</span></div>
+              <div><strong>24/7</strong><span>Security</span></div>
+            </div>
+          </div>
+          <div class="split-image reveal">
+            <img id="introImg" alt="Richardsons fitness centre" />
+          </div>
+        </div>
+      </section>
+      <section class="section" id="residences">
+        <div class="wrap">
+          <div class="eyebrow">The collection</div>
+          <h2>Find your place.</h2>
+          <div class="filterbar" id="filters">
+            <button class="filter active" data-filter="all" aria-pressed="true">
+              All residences</button
+            ><button class="filter" data-filter="1" aria-pressed="false">
+              1 bedroom</button
+            ><button class="filter" data-filter="2" aria-pressed="false">
+              2 bedrooms</button
+            ><button class="filter" data-filter="3" aria-pressed="false">
+              3 bedrooms</button
+            ><button class="filter" data-filter="4" aria-pressed="false">
+              Penthouse
+            </button>
+          </div>
+          <div class="cards" id="cards"></div>
+          <p class="note">
+            Prices are starting-from monthly rates, not quotations for specific
+            units. Contact us to confirm current availability and rental
+            inclusions.
+          </p>
+        </div>
+      </section>
+      <section class="section amenities" id="amenities">
+        <div class="wrap">
+          <div class="eyebrow">Designed for everyday ease</div>
+          <h2>A little more, every day.</h2>
+          <div class="amenity-grid">
+            <div class="amenity">
+              <strong>◉ Swimming pool</strong>Relax and recharge.
+            </div>
+            <div class="amenity">
+              <strong>◇ Fitness centre</strong>Stay active close to home.
+            </div>
+            <div class="amenity">
+              <strong>♨ Sauna & steam</strong>Unwind at your own pace.
+            </div>
+            <div class="amenity">
+              <strong>✦ Housekeeping</strong>Serviced living convenience.
+            </div>
+            <div class="amenity">
+              <strong>⌂ Furnished interiors</strong>Feel at home from day one.
+            </div>
+            <div class="amenity">
+              <strong>◈ Connectivity</strong>Internet and cable TV options.
+            </div>
+            <div class="amenity">
+              <strong>⊕ 24-hour security</strong>Peace of mind.
+            </div>
+            <div class="amenity">
+              <strong>☼ BKK1 location</strong>Dining and daily essentials
+              nearby.
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="gallery">
+        <div class="wrap">
+          <div class="eyebrow">Facilities · Photo gallery</div>
+          <h2>See the spaces.</h2>
+          <div class="gallery-grid" id="facilitiesGrid"></div>
+          <p class="note">
+            Facilities photographs supplied for this Richardsons website. Access
+            and availability are subject to confirmation.
+          </p>
+        </div>
+      </section>
+      <section class="section light" id="contact">
+        <div class="wrap contact-grid">
+          <div>
+            <div class="eyebrow">Private enquiries</div>
+            <h2>Your next chapter starts here.</h2>
+            <p>
+              Contact us to discuss apartment options, availability or to
+              arrange a private viewing.
+            </p>
+            <h3>Cheyvattana Chun</h3>
+            <p>
+              APS Cambodia · Residential Services<br /><a
+                href="tel:+85595555304"
+                >+855 95 555 304</a
+              ><br /><a href="mailto:cheyvattana.chun@aps.com.kh"
+                >cheyvattana.chun@aps.com.kh</a
+              >
+            </p>
+          </div>
+          <form class="form" id="enquiry">
+            <label
+              >Your name<input name="name" required maxlength="100" /></label
+            ><label
+              >Email address<input name="email" type="email" required /></label
+            ><label>Phone / WhatsApp<input name="phone" maxlength="60" /></label
+            ><label
+              >Residence of interest<select
+                name="residence"
+                id="residenceSelect"
+              >
+                <option>General enquiry</option>
+              </select></label
+            ><label
+              >Your message<textarea
+                name="message"
+                maxlength="1500"
+              ></textarea></label
+            ><button type="submit" class="btn">Send enquiry by email ↗</button
+            ><small
+              >Opens your email app with a prefilled message. No details are
+              stored by this page.</small
+            >
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© <span id="year"></span> Richardsons · Serviced Living</span
+        ><span>Enquiries handled by APS Cambodia</span
+        ><a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+    <dialog class="detail" id="detail">
+      <button class="close" id="detailClose" aria-label="Close details">
+        ×
+      </button>
+      <div class="detail-grid">
+        <div class="detail-media" id="detailMedia"></div>
+        <div class="detail-copy">
+          <div class="eyebrow">Richardsons · Serviced living</div>
+          <h2 id="detailTitle"></h2>
+          <p id="detailFacts"></p>
+          <p class="price" id="detailPrice"></p>
+          <p id="detailDesc"></p>
+          <ul id="detailFeatures"></ul>
+          <a href="#contact" class="btn" id="detailEnquire"
+            >Enquire about this residence ↗</a
+          >
+        </div>
+      </div>
+    </dialog>
+    <dialog class="viewer" id="viewer">
+      <div class="viewerbar">
+        <span id="viewerCaption"></span>
+        <div>
+          <button id="prevPhoto" aria-label="Previous photo">←</button
+          ><button id="nextPhoto" aria-label="Next photo">→</button
+          ><button id="closePhoto" aria-label="Close photo viewer">×</button>
+        </div>
+      </div>
+      <img id="viewerImg" alt="" />
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
